@@ -1,0 +1,26 @@
+# Breakwater XI v1.1.1 for Mac
+
+**[Download the Mac installer and first-match guide together (ZIP, 28.8 MB)](https://github.com/Biodecoder/Breakwater-XI-Downloads/releases/download/v1.1.1/Breakwater-XI-1.1.1-Mac-and-Guide.zip)**
+
+[Installer only (DMG, 28.4 MB)](https://github.com/Biodecoder/Breakwater-XI-Downloads/releases/download/v1.1.1/Breakwater-XI-1.1.1-Apple-Silicon.dmg) · [First-match guide (PDF, 343 KB)](https://github.com/Biodecoder/Breakwater-XI-Downloads/releases/download/v1.1.1/Breakwater-XI-First-Match.pdf)
+
+Breakwater XI is an offline football game for **Apple silicon Macs running macOS 13 or later**. You can download and play without an account. The app and DMG are signed with Developer ID and notarized by Apple.
+
+## Install and play
+
+1. If you downloaded the ZIP, open it in Finder to unpack the installer and guide.
+2. Open the DMG and drag **Breakwater XI** to **Applications**. Eject the disk image.
+3. Open the game from **Applications**. For 11v11, choose **Matchday → Friendly**, pick **Sundial Arena** or **Beacon Stadium**, and select **Kick off**.
+
+GitHub’s automatic “Source code” downloads contain only this repository’s instructions.
+
+<details>
+<summary>SHA-256 checksums</summary>
+
+```text
+15f61f42e59ec2eecedb1eda082d5b37dde064a3023daecaf27f13933d46fa7d  Breakwater-XI-1.1.1-Mac-and-Guide.zip
+d4035a95ed922146e2881c347037ddcab84791899605a7ccf13b39bb2cf95b3f  Breakwater-XI-1.1.1-Apple-Silicon.dmg
+104f25ca439174e5b8ea3d7e236fe2f36e70d835199081883da93c38a8cfd77b  Breakwater-XI-First-Match.pdf
+```
+
+</details>
